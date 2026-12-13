@@ -1,5 +1,5 @@
 # 💫 About Me:
-Everyone Knows Who I Am .<br>Full Stack Developer . 
+- Full Stack Developer 
 
 
 ## 🌐 Socials:
